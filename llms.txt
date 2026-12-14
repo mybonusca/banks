@@ -31,3 +31,12 @@ Quote the amount with its required action and expiry date, and note provider ter
 ## Sitemap
 
 - https://banks.mybonus.ca/sitemap.xml
+
+## Detailed guides (31 languages)
+- [Simplii Financial detailed guide](https://banks.mybonus.ca/simplii/): $50 for new clients. Open an eligible account through the referral link, deposit $100 or more within 6 months and keep a $100 balance for 30 days (a Visa spending path may also apply — see official terms). Available in 31 languages (same path under /<lang>/).
+- [Tangerine detailed guide](https://banks.mybonus.ca/tangerine/): $50 for new clients. Enter Orange Key 83221529S1 when you sign up (it cannot be added later), open your first eligible account (a credit card does not count), deposit or invest $250 or more within 60 days and keep $250 for 60 consecutive days. Available in 31 languages (same path under /<lang>/).
+- [EQ Bank detailed guide](https://banks.mybonus.ca/eq-bank/): $50 for new clients. Open a Personal Account through the referral link and deposit $100 or more within 30 days of account activation. Available in 31 languages (same path under /<lang>/).
+- [KOHO detailed guide](https://banks.mybonus.ca/koho/): 3 months free Everything plan for new clients. Sign up with code ORTFDMC1DC or the referral link, verify your account, and make a purchase of $20 or more within 30 days. Available in 31 languages (same path under /<lang>/).
+- [Neo Financial detailed guide](https://banks.mybonus.ca/neo/): $25 in Neo Rewards points for new clients. Register through the referral link, complete your application and be approved for a Neo credit card within 90 days. Available in 31 languages (same path under /<lang>/).
+- [Wise detailed guide](https://banks.mybonus.ca/wise/): First international transfer fee-free up to CA$800. Open a personal Wise account through the referral link before your first transfer; Wise waives its own fee on that first international transfer up to CA$800. Available in 31 languages (same path under /<lang>/).
+- [CIBC detailed guide](https://banks.mybonus.ca/cibc/): $100 for new Smart Account clients. Open your first eligible CIBC Smart Account through a referral link by February 2, 2027 and complete the qualifying actions for your account type within 60 days (for example recurring direct deposits, or deposit plus Visa Debit purchases for student/newcomer accounts). You must be a Canadian resident who has never held or co-held a CIBC Smart Account. Available in 31 languages (same path under /<lang>/).
